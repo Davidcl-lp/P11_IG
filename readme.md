@@ -105,6 +105,7 @@ El método consiste en comprobar si un bolo sufre un cambio brusco de velocidad 
 
 ![Gif del resultado](./public/video/bowling_gif.gif)
 
+El vídeo completo con sonido se encuentra en /public/video/bowling.mp4
 
 ### Referencias utilizadas
 
