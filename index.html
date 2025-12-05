@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego de Bolos</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: #000;
+      font-family: Arial, sans-serif;
+    }
+
+    #app {
+      width: 100%;
+      height: 100%;
+    }
+
+    #ui {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 10;
+      color: #000;
+      user-select: none;
+    }
+
+    #score {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    #powerBar {
+      width: 160px;
+      height: 15px;
+      background: #333;
+      border: 1px solid #111;
+    }
+
+    #powerFill {
+      height: 100%;
+      width: 50%;
+      background: lime;
+    }
+
+    #resetBtn {
+      margin-top: 12px;
+      padding: 6px 12px;
+      background: #e03636;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    #resetBtn:hover {
+      background: #c02121;
+    }
+  
+    #controlsBanner {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.65);
+      color: white;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      line-height: 1.4;
+      z-index: 10;
+      user-select: none;
+    }
+
+    #controlsBanner h4 {
+      margin: 0 0 6px 0;
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app"></div>
+
+  <div id="ui">
+    <div id="score">Puntuación: 0</div>
+
+    <div>
+      <div id="powerBar"><div id="powerFill"></div></div>
+    </div>
+
+    <button id="resetBtn">Reiniciar</button>
+  </div>
+
+  <div id="controlsBanner">
+    <h4>Controles</h4>
+    <div>⬅️ ➡️  Mover bola antes del lanzamiento</div>
+    <div>⬆️ ⬇️  Ajustar potencia</div>
+    <div>⎵ Espacio — Lanzar bola</div>
+    <div>⟳ Reiniciar — Botón en pantalla</div>
+  </div>
+
+  <script type="module">
+    import { startBowlingGame } from "./src/main.js";
+    startBowlingGame(document.getElementById("app"));
+  </script>
+</body>
+</html>
